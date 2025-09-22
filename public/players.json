@@ -1,0 +1,134 @@
+[
+  {
+    "player_id": 1,
+    "player_img": "https://i.ibb.co.com/zT95xydY/gettyimages-1711532753-612x612.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All-Rounder",
+    "player_rating": 92,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Slow left-arm orthodox",
+    "player_price": "$120,000"
+  },
+  {
+    "player_id": 2,
+    "player_img": "https://i.ibb.co.com/zVX4qHLW/bangladeshs-tamim-iqbal-celebrates-reaching-his-century-during-the-J9-EEM9.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "player_rating": 85,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "player_price": "$100,000"
+  },
+  {
+    "player_id": 3,
+    "player_img": "https://i.ibb.co.com/zHttd8xN/gettyimages-2007288707-612x612.jpg",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "player_role": "All-Rounder",
+    "player_rating": 90,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "player_price": "$150,000"
+  },
+  {
+    "player_id": 4,
+    "player_img": "https://i.ibb.co.com/tMkQtpWk/gettyimages-153614422-612x612.jpg",
+    "player_name": "Sunil Narine",
+    "player_country": "West Indies",
+    "player_role": "Bowler",
+    "player_rating": 88,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "player_price": "$130,000"
+  },
+  {
+    "player_id": 5,
+    "player_img": "https://i.ibb.co.com/hJqybBdw/383539.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "player_rating": 87,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "player_price": "$115,000"
+  },
+  {
+    "player_id": 6,
+    "player_img": "https://i.ibb.co.com/dJpst8bg/269383.jpg",
+    "player_name": "David Miller",
+    "player_country": "South Africa",
+    "player_role": "Batsman",
+    "player_rating": 83,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "player_price": "$110,000"
+  },
+  {
+    "player_id": 7,
+    "player_img": "https://i.ibb.co.com/R44THS0M/2019-5-largeimg30-Thursday-2019-201417314.jpg",
+    "player_name": "Imran Tahir",
+    "player_country": "South Africa",
+    "player_role": "Bowler",
+    "player_rating": 84,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Legbreak googly",
+    "player_price": "$105,000"
+  },
+  {
+    "player_id": 8,
+    "player_img": "https://i.ibb.co.com/hFvY9VpK/MV5-BZDIy-Nm-Y5-Nm-Et-Mzgw-ZC00-MGRi-LWE1-ODgt-ZDQ4-NDc4-Nz-Uw-Yj-Q0-Xk-Ey-Xk-Fqc-Gc-V1.jpg",
+    "player_name": "Kieron Pollard",
+    "player_country": "West Indies",
+    "player_role": "All-Rounder",
+    "player_rating": 89,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "player_price": "$145,000"
+  },
+  {
+    "player_id": 9,
+    "player_img": "https://i.ibb.co.com/Z6wWjNRS/images.jpg",
+    "player_name": "Chris Gayle",
+    "player_country": "West Indies",
+    "player_role": "Batsman",
+    "player_rating": 91,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "player_price": "$140,000"
+  },
+  {
+    "player_id": 10,
+    "player_img": "https://i.ibb.co.com/7fwQQnq/liton-das-currently-going-through-a-rough-patch-attempts-to-reinvent-himself-in-the-nets.webp",
+    "player_name": "Liton Das",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper-Batsman",
+    "player_rating": 82,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "—",
+    "player_price": "$95,000"
+  },
+  {
+    "player_id": 11,
+    "player_img": "https://i.ibb.co.com/bgFRHXVv/n5dbf4mo-mushfiqur-rahim-650x400-13-October-23.webp",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper-Batsman",
+    "player_rating": 84,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "—",
+    "player_price": "$98,000"
+  },
+  {
+    "player_id": 12,
+    "player_img": "https://i.ibb.co.com/kV6tQQ01/mahmudullah-1740581184947-16-9.jpg",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "player_role": "All-Rounder",
+    "player_rating": 83,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "player_price": "$102,000"
+  }
+]
