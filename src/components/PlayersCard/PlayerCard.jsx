@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import userImg from "../../assets/user1.png";
 import countyImg from "../../assets/report1.png";
-import {toast} from "react-toastify";
+import { toast } from "react-toastify";
 
 function PlayerCard({
   player,
@@ -12,8 +12,7 @@ function PlayerCard({
 }) {
   const [isSelected, setIsSelected] = useState(false);
   function handleSelected() {
-    if(purchasedPlayers.length === 6)
-    {
+    if (purchasedPlayers.length === 6) {
       toast("You can't buy more than 6 players!");
       return;
     }
@@ -25,7 +24,7 @@ function PlayerCard({
       return;
     }
     setIsSelected(true);
-    setPurchasedPlayers([...purchasedPlayers,player])
+    setPurchasedPlayers([...purchasedPlayers, player]);
     setAvailableBalance(availableBalance - playerPrice);
     toast("Player purchased Successfully!");
   }
@@ -60,7 +59,7 @@ function PlayerCard({
         </div>
         <div className="card-actions flex items-center justify-between mt-4">
           <h3>
-            <span className="font-bold">Price: $</span>{" "}
+            <span className="font-bold">Price: </span>{" "}
             <span>{player.player_price}</span>
           </h3>
           <button

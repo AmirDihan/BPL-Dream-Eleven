@@ -36,7 +36,7 @@ function App() {
           </button>
           <button
             onClick={() => setToggle(false)}
-            className={`btn px-2 py-2 border-r-0 rounded-l-2xl ${
+            className={`btn px-2 py-2 border-l-0 rounded-r-2xl ${
               toggle ? "" : "bg-[#E7FE29]"
             }`}
           >
